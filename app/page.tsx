@@ -303,7 +303,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <footer className="footer">2026 Gervas Shukrani. Built with Next.js.</footer>
+      <footer className="footer">2026 Gladness Tobias. Built with Next.js.</footer>
     </div>
   );
 }

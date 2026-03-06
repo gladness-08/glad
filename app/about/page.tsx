@@ -9,7 +9,7 @@ export default function AboutPage() {
         <span className="pill">About Me</span>
         <h1>Building useful digital products with clean engineering.</h1>
         <p className="lead">
-          I am Gervas Shukrani, a web developer focused on practical software
+          I am Gladness Tobias, a web developer focused on practical software
           that solves real user problems. I care about strong UX, efficient
           backend logic, and stable deployments.
         </p>

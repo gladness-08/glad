@@ -13,9 +13,9 @@ const body = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Gervas Shukrani | Portfolio",
+  title: "Gladness Tobias | Portfolio",
   description:
-    "Portfolio website for Gervas Shukrani - web developer focused on modern, fast, and user-friendly products.",
+    "Portfolio website for Gladness Tobias - web developer focused on modern, fast, and user-friendly products.",
 };
 
 export default function RootLayout({

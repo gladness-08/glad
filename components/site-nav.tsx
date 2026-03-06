@@ -10,7 +10,7 @@ export default function SiteNav({ current }: SiteNavProps) {
   return (
     <nav className="nav">
       <Link className="brand" href="/">
-        Gervas Shukrani
+        Gladness Tobias
       </Link>
       <div className="links">
         <Link className={current === "home" ? "activeLink" : ""} href="/">
